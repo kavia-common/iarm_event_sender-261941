@@ -55,7 +55,8 @@ static struct eventList{
 	{"PartnerIdEvent",IARM_BUS_SYSMGR_SYSSTATE_PARTNERID_CHANGE},
     {"FirmwareStateEvent",IARM_BUS_SYSMGR_SYSSTATE_FIRMWARE_UPDATE_STATE},
     {"IpmodeEvent",IARM_BUS_SYSMGR_SYSSTATE_IP_MODE},
-    {"usbdetected",IARM_BUS_SYSMGR_SYSSTATE_USB_DETECTED}
+    {"usbdetected",IARM_BUS_SYSMGR_SYSSTATE_USB_DETECTED},
+    {"LogUploadEvent",IARM_BUS_SYSMGR_SYSSTATE_LOG_UPLOAD}
 };
 
 #define EVENT_INTRUSION "IntrusionEvent"
